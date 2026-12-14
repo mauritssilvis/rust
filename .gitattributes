@@ -1,6 +1,8 @@
-# Created by https://gitattributes.io/api/common
+# Created by https://gitattributes.io/api/common,markdown,rust
+# Edit at https://gitattributes.io/?templates=common,markdown,rust
 # Adapted according to https://stackoverflow.com/a/42135910/12911324
 
+### Common ###
 # Common settings that generally should always be used with your language specific settings
 
 # Auto detect text files and perform LF normalization
@@ -8,7 +10,6 @@
 
 #
 # The above will handle all files NOT found below
-#
 
 # Documents
 *.bibtex   text diff=bibtex
@@ -53,6 +54,7 @@
 # Scripts
 *.bash     text eol=lf
 *.fish     text eol=lf
+*.ksh      text eol=lf
 *.sh       text eol=lf
 *.zsh      text eol=lf
 # These are explicitly windows files and should use crlf
@@ -69,20 +71,41 @@
 
 # Archives
 *.7z       binary
+*.bz       binary
+*.bz2      binary
+*.bzip2    binary
 *.gz       binary
+*.lz       binary
+*.lzma     binary
+*.rar      binary
 *.tar      binary
+*.taz      binary
+*.tbz      binary
+*.tbz2     binary
 *.tgz      binary
+*.tlz      binary
+*.txz      binary
+*.xz       binary
+*.Z        binary
 *.zip      binary
+*.zst      binary
 
 # Text files where line endings should be preserved
 *.patch    -text
 
-#
 # Exclude files from exporting
-#
 
 .gitattributes export-ignore
 .gitignore     export-ignore
 .gitkeep       export-ignore
 
-# End of https://gitattributes.io/api/common
+### Markdown ###
+# Apply override to all files in the directory
+*.md linguist-detectable
+
+### Rust ###
+*.rs       text diff=rust
+*.toml     text diff=toml
+Cargo.lock text
+
+# End of https://gitattributes.io/api/common,markdown,rust
