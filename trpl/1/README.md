@@ -5,6 +5,44 @@
 In this folder, I'm keeping notes on [Chapter 1](https://rust-book.cs.brown.edu/ch01-00-getting-started.html) of the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language book](https://doc.rust-lang.org/book/).
 Refer to the [parent folder](..) for an overview of all the chapters.
 
+## 1.1 Installation
+
+The Rust Programming Language book recommends installing Rust using `rustup`.
+
+On macOS, the following command will do so:
+
+```shell
+curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
+```
+
+On Windows, you can, for example, install `rustup` using [Scoop](https://scoop.sh/):
+
+```shell
+scoop bucket add main
+scoop install main/rustup
+```
+
+To make use of C libraries, or create executable binaries or dynamic libraries, Rust needs an operating-system-specific toolchain.
+
+On macOS, the required components can be installed using:
+
+```shell
+xcode-select --install
+```
+
+After installing `rustup` using Scoop on Windows:
+
+- Download [Visual Studio Community](https://visualstudio.microsoft.com/downloads/).
+- During the installation, select Desktop development with C++.
+
+Finally, invoke the Rust compiler to check the Rust installation:
+
+```shell
+rustc --version
+```
+
+If you're experiencing issues, refer to the [Troubleshooting](https://rust-book.cs.brown.edu/ch01-01-installation.html#troubleshooting) section of the Rust book.
+
 ## License
 
 Copyright © 2026 Maurits Silvis
