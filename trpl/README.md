@@ -4,6 +4,12 @@
 
 In this folder, I'll keep notes on learning Rust using the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language book](https://doc.rust-lang.org/book/).
 
+So far, I've made notes on the following chapters:
+
+1. [Getting started](1)
+
+Refer to the [parent folder](../README.md) for my notes on other Rust learning resources.
+
 ## License
 
 Copyright © 2026 Maurits Silvis
