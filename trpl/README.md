@@ -2,7 +2,7 @@
 
 ## Introduction
 
-In this folder, I'll keep notes on learning Rust using the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language book](https://doc.rust-lang.org/book/).
+In this folder, I'm keeping notes on learning Rust using the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language (TRPL) book](https://doc.rust-lang.org/book/).
 
 So far, I've made notes on the following chapters:
 

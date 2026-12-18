@@ -4,11 +4,11 @@
 
 ## Introduction
 
-In this educational project, I'll record my journey learning the Rust programming language.
+In this educational project, I'm recording my journey learning the Rust programming language.
 
-Specifically, I'm keeping notes on learning Rust using several resources:
+Specifically, I'm keeping notes on learning Rust with the following resources:
 
-- In the [trpl](trpl) folder, I go through the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language book](https://doc.rust-lang.org/book/).
+- In the [trpl](trpl) folder, I go through the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language (TRPL) book](https://doc.rust-lang.org/book/).
 
 ## License
 

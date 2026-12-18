@@ -2,8 +2,9 @@
 
 ## Introduction
 
-In this folder, I'm keeping notes on [Chapter 1](https://rust-book.cs.brown.edu/ch01-00-getting-started.html) of the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language book](https://doc.rust-lang.org/book/).
-Refer to the [parent folder](..) for an overview of all the chapters.
+In this file, I'm keeping notes on [Chapter 1](https://rust-book.cs.brown.edu/ch01-00-getting-started.html) of the [Cognitive Engineering Lab fork](https://rust-book.cs.brown.edu/) of [The Rust Programming Language (TRPL) book](https://doc.rust-lang.org/book/).
+
+Refer to the [parent folder](..) for an overview of all the chapters I've processed.
 
 ## 1.1 Installation
 
@@ -30,10 +31,10 @@ On macOS, the required components can be installed using:
 xcode-select --install
 ```
 
-After installing `rustup` using Scoop on Windows:
+On Windows, execute the following steps after installing `rustup` using Scoop:
 
-- Download [Visual Studio Community](https://visualstudio.microsoft.com/downloads/).
-- During the installation, select Desktop development with C++.
+- Download and start the installation of [Visual Studio Community](https://visualstudio.microsoft.com/downloads/).
+- During the installation, select the package “Desktop development with C++.”
 
 Finally, invoke the Rust compiler to check the Rust installation:
 
