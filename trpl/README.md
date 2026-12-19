@@ -7,6 +7,7 @@ In this folder, I'm keeping notes on learning Rust using the [Cognitive Engineer
 So far, I've made notes on the following chapters:
 
 1. [Getting started](1)
+2. [Appendix](23)
 
 Refer to the [parent folder](../README.md) for my notes on other Rust learning resources.
 
