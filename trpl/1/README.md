@@ -8,6 +8,8 @@ Refer to the [parent folder](..) for an overview of all the chapters I've proces
 
 ## 1.1 Installation
 
+### Rust
+
 The Rust Programming Language book recommends installing Rust using `rustup`.
 
 On macOS, the following command will do so:
@@ -23,6 +25,8 @@ scoop bucket add main
 scoop install main/rustup
 ```
 
+### Toolchain
+
 To make use of C libraries, or create executable binaries or dynamic libraries, Rust needs an operating-system-specific toolchain.
 
 On macOS, the required components can be installed using:
@@ -36,7 +40,9 @@ On Windows, execute the following steps after installing `rustup` using Scoop:
 - Download and start the installation of [Visual Studio Community](https://visualstudio.microsoft.com/downloads/).
 - During the installation, select the package “Desktop development with C++.”
 
-Finally, invoke the Rust compiler to check the Rust installation:
+### Troubleshooting
+
+Invoke the Rust compiler to check the Rust installation:
 
 ```shell
 rustc --version
